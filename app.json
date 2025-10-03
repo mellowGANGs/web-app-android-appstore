@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "Mynbala",
+    "slug": "mynbala-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#fec421"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.mynbala.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#fec421"
+      },
+      "package": "com.mynbala.app"
+    },
+    "web": {}
+  }
+}
